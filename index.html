@@ -1,11 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research overview</title>
+    <link rel="stylesheet" href="css/index_style.css">
 </head>
 <body>
-    FUT research overview
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">FUT実践学演習</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">概要</a></li>
+                    <li><a href="#themes">研究テーマ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>FUT実践学演習</h1>
+            <p>私が取り組んでいるテーマについてまとめたWebサイト</p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <section id="about" class="fade-in">
+            <h2>研究概要</h2>
+            <div class="card">
+                <p>本研究では、多くのユーザーがGEEを使えるようにすることを目標としている。</p>
+                <br>
+                <p>GEEは、Googleが提供するクラウドベースのリモートセンシングデータ処理プラットフォームであり、衛星画像や地理空間データを大規模に処理・分析することができます。</p>
+            </div>
+        </section>
+
+        <section id="themes" class="fade-in">
+            <h2>主要な研究テーマと開発物</h2>
+            <div class="grid">
+                <div class="grid-card">
+                    <h3>1. Pythonを用いたGEEからの画像取得</h3>
+                    <p>
+                        Google Earth Engine（GEE）を利用し、多くの期間の画像を簡単に取得できることを目標とし研究を行っている。
+                    </p>
+                    <button class="repo-btn" data-repo="GEE_GUI">リポジトリを見る</button>
+                </div>
+                <div class="grid-card">
+                    <h3>2. 画像解析ソフトの開発</h3>
+                    <p>
+                        個人のPCでPythonを使用してのtiffファイルの読み込み/解析ソフトウェアの開発を行っている。
+                    </p>
+                    <button class="repo-btn" data-repo="Tiff_Loader">リポジトリを見る</button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 </p>
+    </footer>
+
+    <script src="js/index_script.js"></script>
 </body>
 </html>
