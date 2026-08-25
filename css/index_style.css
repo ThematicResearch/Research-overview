@@ -241,3 +241,32 @@ footer {
         padding: 2rem 1rem;
     }
 }
+
+/* お問い合わせ（Contact）用スタイル */
+.contact-card p {
+    margin-bottom: 1rem;
+}
+
+ul.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+ul.contact-list li {
+    padding: 0.5rem 0;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+ul.contact-list li a {
+    color: var(--secondary-color);
+    text-decoration: underline;
+    word-break: break-all;
+    transition: color 0.2s;
+}
+
+ul.contact-list li a:hover {
+    color: #1d4ed8;
+}
